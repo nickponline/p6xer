@@ -1,0 +1,56 @@
+{
+  "name": "p6xer",
+  "version": "1.0.0",
+  "description": "JavaScript library for parsing and manipulating Primavera P6 XER files with DCMA 14-point schedule analysis",
+  "main": "src/index.js",
+  "module": "src/index.js",
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./src/index.js",
+      "default": "./src/index.js"
+    },
+    "./reader": {
+      "import": "./src/reader.js"
+    },
+    "./writer": {
+      "import": "./src/writer.js"
+    },
+    "./dcma14": {
+      "import": "./src/dcma14/analysis.js"
+    }
+  },
+  "files": [
+    "src/**/*"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "test:verbose": "node --test --test-reporter spec test/*.test.js"
+  },
+  "keywords": [
+    "primavera",
+    "p6",
+    "xer",
+    "parser",
+    "project-management",
+    "schedule",
+    "construction",
+    "dcma",
+    "cpm",
+    "critical-path",
+    "gantt",
+    "oracle"
+  ],
+  "author": "",
+  "license": "LGPL-2.1",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "bugs": {
+    "url": ""
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
